@@ -27,10 +27,19 @@
             "@@context": "https://schema.org",
             "@@type": "Organization",
             "name": "TVFlix Pro",
+            "legalName": "Revive Pinnacle LLC",
             "url": "https://tvflixpro.com",
             "logo": "https://tvflixpro.com/frontend/assets/my-img/logo.png",
             "email": "sales@tvflixpro.com",
             "telephone": "+1-877-347-7083",
+            "address": {
+                "@@type": "PostalAddress",
+                "streetAddress": "7101 Kaiser PL",
+                "addressLocality": "Falls Church",
+                "addressRegion": "VA",
+                "postalCode": "22042",
+                "addressCountry": "US"
+            },
             "contactPoint": {
                 "@@type": "ContactPoint",
                 "telephone": "+1-877-347-7083",
@@ -342,6 +351,10 @@
                                 <i class="ph ph-envelope-simple" aria-hidden="true"></i>
                                 <span>sales@tvflixpro.com</span>
                             </a>
+                            <div class="footer-contact-item mt-2">
+                                <i class="ph ph-map-pin" aria-hidden="true"></i>
+                                <span><strong class="block mb-0.5 font-semibold text-(--footer-title)">Revive Pinnacle LLC</strong>7101 Kaiser PL<br>Falls Church, VA 22042</span>
+                            </div>
                         </div>
 
                     </div>
@@ -351,7 +364,7 @@
             <!-- Legal row -->
             <div class="footer-bottom">
                 <div class="container footer-bottom-inner">
-                    <span>&copy; {{ date('Y') }} TVFlix Pro. Independent Authorized Retailer. Not a direct TV or internet service provider.</span>
+                    <span>&copy; {{ date('Y') }} TVFlix Pro (Revive Pinnacle LLC). All rights reserved.</span>
                     <ul class="footer-nav" role="list">
                         <li><a href="{{ route('privacy-policy') }}">Privacy Policy</a></li>
                         <li><a href="{{ route('terms') }}">Terms &amp; Conditions</a></li>

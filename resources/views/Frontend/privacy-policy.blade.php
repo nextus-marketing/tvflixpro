@@ -24,7 +24,7 @@
         <div class="p-8 sm:p-10 bg-(--custom-card) rounded-(--custom-radius-photo) border border-(--color-border) grid gap-8 text-[1rem] leading-[1.7] text-(--color-text-soft)">
             <div>
                 <h2 class="text-[1.375rem] font-bold text-(--color-text) mb-2">1. Overview</h2>
-                <p>This Privacy Policy explains how we collect, use, and protect information when you visit our website or call our toll-free order desk at <a href="tel:+18773477083" class="text-primary font-semibold">+1 (877) 347-7083</a> to compare satellite TV, home internet, and bundle services.</p>
+                <p>This Privacy Policy explains how <b>Revive Pinnacle LLC</b> (operating TVFlix Pro at tvflixpro.com) collects, uses, and protects information when you visit our website or call our toll-free order desk at <a href="tel:+18773477083" class="text-primary font-semibold">+1 (877) 347-7083</a> to compare satellite TV, home internet, and bundle services.</p>
             </div>
 
             <div>
@@ -49,7 +49,7 @@
 
             <div>
                 <h2 class="text-[1.375rem] font-bold text-(--color-text) mb-2">6. Contact Us</h2>
-                <p>If you have questions about this Privacy Policy, please call <a href="tel:+18773477083" class="text-primary font-semibold">+1 (877) 347-7083</a> or email <a href="mailto:sales@tvflixpro.com" class="text-primary font-semibold">sales@tvflixpro.com</a>.</p>
+                <p>If you have questions about this Privacy Policy, please call <a href="tel:+18773477083" class="text-primary font-semibold">+1 (877) 347-7083</a>, email <a href="mailto:sales@tvflixpro.com" class="text-primary font-semibold">sales@tvflixpro.com</a>, or write to <b>Revive Pinnacle LLC</b>, 7101 Kaiser PL, Falls Church, VA 22042.</p>
             </div>
         </div>
     </div>

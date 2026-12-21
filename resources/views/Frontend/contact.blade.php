@@ -67,6 +67,16 @@
                     </div>
                 </div>
 
+                <div class="flex items-start gap-4 p-4 rounded-xl bg-(--color-bg)">
+                    <span class="grid place-items-center size-10 rounded-lg bg-primary text-(--color-on-primary) shrink-0">
+                        <i class="ph ph-map-pin text-xl" aria-hidden="true"></i>
+                    </span>
+                    <div>
+                        <strong class="block text-[1rem] font-semibold">Revive Pinnacle LLC</strong>
+                        <span class="text-[0.9375rem] text-(--color-text-soft)">7101 Kaiser PL, Falls Church, VA 22042</span>
+                    </div>
+                </div>
+
 
                 <div class="flex items-start gap-4 p-4 rounded-xl bg-(--color-bg)">
                     <span class="grid place-items-center size-10 rounded-lg bg-primary text-(--color-on-primary) shrink-0">
