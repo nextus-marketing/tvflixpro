@@ -1,6 +1,7 @@
 @extends('layouts.frontend')
 @section('title', 'Terms & Conditions | TVFlix Pro')
 @section('meta_description', 'Review the Terms & Conditions for using TVFlix Pro (tvflixpro.com) and our independent TV and internet comparison and ordering service.')
+@section('meta_keywords', 'TVFlix Pro terms and conditions, Revive Pinnacle LLC, independent authorized retailer, tvflixpro.com')
 
 @section('content')
 <section class="custom-ph relative isolate overflow-clip pt-[clamp(2.25rem,1rem_+_3.5vw,4.5rem)] pb-(--section-space)" aria-labelledby="terms-title">

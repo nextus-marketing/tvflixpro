@@ -1,6 +1,7 @@
 @extends('layouts.frontend')
 @section('title', 'TVFlix Pro — Compare Satellite TV & Internet Bundles by Phone')
 @section('meta_description', 'Compare satellite TV packages, high-speed home internet plans, and TV & internet bundles available at your US address with TVFlix Pro. Call +1 (877) 347-7083.')
+@section('meta_keywords', 'TVFlix Pro, satellite TV packages, home internet plans, TV and internet bundles, address availability check, compare TV plans, US internet providers')
 
 @section('content')
 <!-- HERO -->
@@ -39,7 +40,7 @@
 
         <div class="relative w-full max-w-176 justify-self-center" data-anim="fade" data-anim-offset="0" data-anim-delay="150">
             <figure class="aspect-[5/4] overflow-hidden bg-soft rounded-(--custom-radius-photo) max-sm:aspect-[4/3]">
-                <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-hero-help.webp" alt="A customer specialist helping a caller compare home TV and internet plans" style="object-position: 50% 25%" fetchpriority="high" decoding="async">
+                <img class="size-full object-cover" src="/frontend/assets/my-img/hero-specialist.jpg" alt="A customer specialist helping a caller compare home TV and internet plans" style="object-position: 50% 25%" fetchpriority="high" decoding="async">
             </figure>
 
             <div class="custom-hero-slot">
@@ -84,7 +85,7 @@
         <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4" data-anim-stagger="100">
             <article class="icon-box icon-box--card custom-services-card" data-anim="fade-up">
                 <figure class="custom-services-media aspect-[16/10] overflow-hidden bg-soft">
-                    <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-svc-managed.webp" alt="Satellite TV packages and channel lineups" loading="lazy" decoding="async">
+                    <img class="size-full object-cover" src="/frontend/assets/my-img/svc-satellite-tv.jpg" alt="Satellite TV packages and channel lineups" loading="lazy" decoding="async">
                 </figure>
                 <span class="icon-box-icon custom-services-icon" aria-hidden="true"><i class="ph ph-television"></i></span>
                 <h3 class="custom-services-name">
@@ -96,7 +97,7 @@
 
             <article class="icon-box icon-box--card custom-services-card" data-anim="fade-up">
                 <figure class="custom-services-media aspect-[16/10] overflow-hidden bg-soft">
-                    <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-svc-cloud.webp" alt="High-speed home and satellite internet plans" loading="lazy" decoding="async">
+                    <img class="size-full object-cover" src="/frontend/assets/my-img/svc-home-internet.jpg" alt="High-speed home and satellite internet plans" loading="lazy" decoding="async">
                 </figure>
                 <span class="icon-box-icon custom-services-icon" aria-hidden="true"><i class="ph ph-wifi-high"></i></span>
                 <h3 class="custom-services-name">
@@ -108,7 +109,7 @@
 
             <article class="icon-box icon-box--card custom-services-card" data-anim="fade-up">
                 <figure class="custom-services-media aspect-[16/10] overflow-hidden bg-soft">
-                    <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-svc-helpdesk.webp" alt="Combined TV and internet bundles" loading="lazy" decoding="async">
+                    <img class="size-full object-cover" src="/frontend/assets/my-img/svc-tv-internet-bundle.jpg" alt="Combined TV and internet bundles" loading="lazy" decoding="async">
                 </figure>
                 <span class="icon-box-icon custom-services-icon" aria-hidden="true"><i class="ph ph-package"></i></span>
                 <h3 class="custom-services-name">
@@ -142,7 +143,7 @@
         </div>
 
         <figure class="custom-onboarding-photo aspect-[21/8] overflow-hidden bg-soft rounded-(--custom-radius-photo) max-sm:aspect-[4/3]" data-anim="fade-up">
-            <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-onboarding.webp" alt="Order specialists checking provider availability across the United States" loading="lazy" decoding="async">
+            <img class="size-full object-cover" src="/frontend/assets/my-img/about-team.jpg" alt="Order specialists checking provider availability across the United States" style="object-position: 50% 30%" loading="lazy" decoding="async">
         </figure>
 
         <ol class="custom-onboarding-steps sm:grid-cols-2 lg:grid-cols-4 lg:-mt-22 lg:mb-0 lg:mx-10 lg:pt-9 lg:pb-10 lg:px-10 lg:bg-(--custom-card) lg:rounded-(--custom-radius-photo)" data-anim="fade-up" data-anim-delay="120">
@@ -232,7 +233,7 @@
 
         <figure class="[align-self:start]" data-anim="fade-up" data-anim-delay="150">
             <div class="custom-testimonials-media">
-                <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-megan-clarke.webp" alt="Customer reviewing TV and internet bundle options at home" style="object-position: 50% 25%" loading="lazy" decoding="async">
+                <img class="size-full object-cover" src="/frontend/assets/my-img/customer-review.jpg" alt="Customer reviewing TV and internet bundle options at home" style="object-position: 50% 25%" loading="lazy" decoding="async">
                 <span class="custom-testimonials-result"><span class="custom-dot custom-dot--ok" aria-hidden="true"></span>Ordered in one 10-minute call</span>
             </div>
             <blockquote class="custom-testimonials-quote">

@@ -1,6 +1,8 @@
 @extends('layouts.frontend')
 @section('title', 'About Us — TVFlix Pro Independent TV & Internet Order Desk')
 @section('meta_description', 'Learn about TVFlix Pro, an independent authorized US retailer helping households compare satellite TV, home internet, and bundle plans in one phone call.')
+@section('meta_keywords', 'about TVFlix Pro, Revive Pinnacle LLC, independent authorized retailer, TV and internet comparison, US order desk')
+@section('og_image', 'https://tvflixpro.com/frontend/assets/my-img/about-team.jpg')
 
 @section('content')
 <!-- PAGE HEADER -->
@@ -35,7 +37,7 @@
 
         <div class="relative w-full max-w-168" data-anim="fade" data-anim-offset="0" data-anim-delay="150">
             <figure class="aspect-[5/4] overflow-hidden bg-soft rounded-(--custom-radius-photo) max-sm:aspect-[4/3]">
-                <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-team.webp" alt="Specialists assisting customers by phone" style="object-position: 50% 30%" fetchpriority="high" decoding="async">
+                <img class="size-full object-cover" src="/frontend/assets/my-img/about-team.jpg" alt="Specialists assisting customers by phone" style="object-position: 50% 30%" fetchpriority="high" decoding="async">
             </figure>
         </div>
     </div>

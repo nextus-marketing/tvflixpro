@@ -1,6 +1,7 @@
 @extends('layouts.frontend')
 @section('title', 'Privacy Policy | TVFlix Pro')
 @section('meta_description', 'Read the TVFlix Pro Privacy Policy to learn how we collect, use, and protect your information when you visit tvflixpro.com or call our order desk.')
+@section('meta_keywords', 'TVFlix Pro privacy policy, Revive Pinnacle LLC, data protection, tvflixpro.com')
 
 @section('content')
 <section class="custom-ph relative isolate overflow-clip pt-[clamp(2.25rem,1rem_+_3.5vw,4.5rem)] pb-(--section-space)" aria-labelledby="privacy-title">

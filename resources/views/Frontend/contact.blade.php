@@ -1,6 +1,7 @@
 @extends('layouts.frontend')
 @section('title', 'Contact Us — Call TVFlix Pro at +1 (877) 347-7083')
 @section('meta_description', 'Contact TVFlix Pro 24/7 by calling +1 (877) 347-7083 or emailing sales@tvflixpro.com for address-level TV and internet plan availability.')
+@section('meta_keywords', 'contact TVFlix Pro, +1 877 347 7083, sales@tvflixpro.com, Revive Pinnacle LLC, TV and internet order desk')
 
 @section('content')
 <!-- PAGE HEADER -->

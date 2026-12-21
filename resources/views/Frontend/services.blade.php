@@ -1,6 +1,8 @@
 @extends('layouts.frontend')
 @section('title', 'Services — Satellite TV, Internet & Bundles | TVFlix Pro')
 @section('meta_description', 'Explore TVFlix Pro services: satellite TV packages, home & satellite internet plans, TV & internet bundles, and instant address availability checks across all 50 US states.')
+@section('meta_keywords', 'TVFlix Pro services, satellite TV packages, home internet, satellite internet, TV and internet bundles, address availability check')
+@section('og_image', 'https://tvflixpro.com/frontend/assets/my-img/svc-tv-internet-bundle.jpg')
 
 @section('content')
 <!-- PAGE HEADER -->
@@ -40,7 +42,7 @@
         <!-- Satellite TV -->
         <article id="satellite-tv" class="custom-sv-card" data-anim="fade-up">
             <figure class="custom-sv-media overflow-hidden bg-soft">
-                <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-svc-managed.webp" alt="Satellite TV packages" loading="lazy" decoding="async">
+                <img class="size-full object-cover" src="/frontend/assets/my-img/svc-satellite-tv.jpg" alt="Satellite TV packages" loading="lazy" decoding="async">
             </figure>
             <div class="custom-sv-body">
                 <div class="custom-sv-top">
@@ -67,7 +69,7 @@
         <!-- Home & Satellite Internet -->
         <article id="internet-plans" class="custom-sv-card" data-anim="fade-up">
             <figure class="custom-sv-media overflow-hidden bg-soft">
-                <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-svc-cloud.webp" alt="Home and satellite internet plans" loading="lazy" decoding="async">
+                <img class="size-full object-cover" src="/frontend/assets/my-img/svc-home-internet.jpg" alt="Home and satellite internet plans" loading="lazy" decoding="async">
             </figure>
             <div class="custom-sv-body">
                 <div class="custom-sv-top">
@@ -94,7 +96,7 @@
         <!-- TV & Internet Bundles -->
         <article id="tv-internet-bundles" class="custom-sv-card" data-anim="fade-up">
             <figure class="custom-sv-media overflow-hidden bg-soft">
-                <img class="size-full object-cover" src="/frontend/assets/media/demos/it-services-1/its1-svc-helpdesk.webp" alt="TV and internet bundle packages" loading="lazy" decoding="async">
+                <img class="size-full object-cover" src="/frontend/assets/my-img/svc-tv-internet-bundle.jpg" alt="TV and internet bundle packages" loading="lazy" decoding="async">
             </figure>
             <div class="custom-sv-body">
                 <div class="custom-sv-top">

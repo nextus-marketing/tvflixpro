@@ -7,46 +7,64 @@
         <meta name="framo-font-files" content="/frontend/assets/fonts/">
         <title>@yield('title', 'TVFlix Pro — Compare Satellite TV & Internet Bundles')</title>
         <meta name="description" content="@yield('meta_description', 'TVFlix Pro helps US households compare satellite TV packages, high-speed home internet plans, and bundled deals available at your address in one quick phone call.')">
-        <meta name="robots" content="index, follow">
+        <meta name="keywords" content="@yield('meta_keywords', 'TVFlix Pro, satellite TV packages, home internet plans, TV and internet bundles, address availability check, compare TV and internet plans, US satellite internet')">
+        <meta name="author" content="TVFlix Pro (Revive Pinnacle LLC)">
+        <meta name="robots" content="@yield('meta_robots', 'index, follow')">
+        <meta name="theme-color" content="#ff5630">
         <link rel="canonical" href="@yield('canonical', 'https://tvflixpro.com' . (request()->getPathInfo() === '/' ? '' : request()->getPathInfo()))">
 
-        <meta property="og:type" content="website">
+        <!-- Open Graph -->
+        <meta property="og:locale" content="en_US">
+        <meta property="og:type" content="@yield('og_type', 'website')">
         <meta property="og:site_name" content="TVFlix Pro">
         <meta property="og:title" content="@yield('title', 'TVFlix Pro — Compare Satellite TV & Internet Bundles')">
         <meta property="og:description" content="@yield('meta_description', 'TVFlix Pro helps US households compare satellite TV packages, high-speed home internet plans, and bundled deals available at your address in one quick phone call.')">
         <meta property="og:url" content="@yield('canonical', 'https://tvflixpro.com' . (request()->getPathInfo() === '/' ? '' : request()->getPathInfo()))">
-        <meta property="og:image" content="https://tvflixpro.com/frontend/assets/my-img/logo.png">
+        <meta property="og:image" content="@yield('og_image', 'https://tvflixpro.com/frontend/assets/my-img/hero-specialist.jpg')">
+        <meta property="og:image:alt" content="@yield('og_image_alt', 'TVFlix Pro — Satellite TV, Home Internet & Bundles')">
 
+        <!-- Twitter Card -->
         <meta name="twitter:card" content="summary_large_image">
         <meta name="twitter:title" content="@yield('title', 'TVFlix Pro — Compare Satellite TV & Internet Bundles')">
         <meta name="twitter:description" content="@yield('meta_description', 'TVFlix Pro helps US households compare satellite TV packages, high-speed home internet plans, and bundled deals available at your address in one quick phone call.')">
-        <meta name="twitter:image" content="https://tvflixpro.com/frontend/assets/my-img/logo.png">
+        <meta name="twitter:image" content="@yield('og_image', 'https://tvflixpro.com/frontend/assets/my-img/hero-specialist.jpg')">
+        <meta name="twitter:image:alt" content="@yield('og_image_alt', 'TVFlix Pro — Satellite TV, Home Internet & Bundles')">
 
+        <!-- Structured Data -->
         <script type="application/ld+json">
         {
             "@@context": "https://schema.org",
-            "@@type": "Organization",
-            "name": "TVFlix Pro",
-            "legalName": "Revive Pinnacle LLC",
-            "url": "https://tvflixpro.com",
-            "logo": "https://tvflixpro.com/frontend/assets/my-img/logo.png",
-            "email": "sales@tvflixpro.com",
-            "telephone": "+1-877-347-7083",
-            "address": {
-                "@@type": "PostalAddress",
-                "streetAddress": "7101 Kaiser PL",
-                "addressLocality": "Falls Church",
-                "addressRegion": "VA",
-                "postalCode": "22042",
-                "addressCountry": "US"
-            },
-            "contactPoint": {
-                "@@type": "ContactPoint",
-                "telephone": "+1-877-347-7083",
-                "contactType": "sales",
-                "areaServed": "US",
-                "availableLanguage": "English"
-            }
+            "@@graph": [
+                {
+                    "@@type": "Organization",
+                    "name": "TVFlix Pro",
+                    "legalName": "Revive Pinnacle LLC",
+                    "url": "https://tvflixpro.com",
+                    "logo": "https://tvflixpro.com/frontend/assets/my-img/logo.png",
+                    "email": "sales@tvflixpro.com",
+                    "telephone": "+1-877-347-7083",
+                    "address": {
+                        "@@type": "PostalAddress",
+                        "streetAddress": "7101 Kaiser PL",
+                        "addressLocality": "Falls Church",
+                        "addressRegion": "VA",
+                        "postalCode": "22042",
+                        "addressCountry": "US"
+                    },
+                    "contactPoint": {
+                        "@@type": "ContactPoint",
+                        "telephone": "+1-877-347-7083",
+                        "contactType": "sales",
+                        "areaServed": "US",
+                        "availableLanguage": "English"
+                    }
+                },
+                {
+                    "@@type": "WebSite",
+                    "name": "TVFlix Pro",
+                    "url": "https://tvflixpro.com"
+                }
+            ]
         }
         </script>
         <link rel="icon" href="/frontend/assets/my-img/favicon.png" sizes="32x32">
@@ -169,6 +187,91 @@
                 margin: 1rem 0 0;
                 font-size: 0.875rem;
                 color: #62666f;
+            }
+            @media (max-width: 1023px) {
+                .custom-nav-action {
+                    display: none !important;
+                }
+            }
+            @media (max-width: 639px) {
+                .site-topbar-aside {
+                    display: none;
+                }
+            }
+            .floating-call-btn {
+                position: fixed;
+                bottom: 2rem;
+                left: 2rem;
+                z-index: 990;
+                display: inline-flex;
+                align-items: center;
+                gap: 0.625rem;
+                text-decoration: none;
+                color: #ffffff;
+            }
+            .floating-call-icon {
+                position: relative;
+                display: grid;
+                place-items: center;
+                width: 3.25rem;
+                height: 3.25rem;
+                border-radius: 9999px;
+                background: var(--color-primary, #ff5630);
+                color: #ffffff;
+                font-size: 1.375rem;
+                box-shadow: 0 10px 25px -5px rgba(255, 86, 48, 0.45);
+                transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, filter 0.25s ease;
+            }
+            .floating-call-icon::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                border-radius: 9999px;
+                background: var(--color-primary, #ff5630);
+                opacity: 0.35;
+                z-index: -1;
+                animation: floating-call-pulse 2.2s ease-out infinite;
+            }
+            .floating-call-btn:hover .floating-call-icon {
+                transform: translateY(-3px) scale(1.06);
+                box-shadow: 0 16px 32px -6px rgba(255, 86, 48, 0.55);
+                filter: brightness(1.04);
+            }
+            .floating-call-btn:hover .floating-call-icon::before {
+                animation: none;
+                opacity: 0;
+            }
+            .floating-call-label {
+                padding: 0.5rem 0.9rem;
+                border-radius: 9999px;
+                background: #16181d;
+                color: #ffffff;
+                font-size: 0.875rem;
+                font-weight: 600;
+                white-space: nowrap;
+                box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+                opacity: 0;
+                transform: translateX(-8px);
+                pointer-events: none;
+                transition: opacity 0.22s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+            }
+            .floating-call-btn:hover .floating-call-label,
+            .floating-call-btn:focus-visible .floating-call-label {
+                opacity: 1;
+                transform: translateX(0);
+            }
+            @keyframes floating-call-pulse {
+                0% { transform: scale(1); opacity: 0.45; }
+                75%, 100% { transform: scale(1.55); opacity: 0; }
+            }
+            @media (max-width: 639px) {
+                .floating-call-btn {
+                    bottom: 1.25rem;
+                    left: 1.25rem;
+                }
+                .floating-call-label {
+                    display: none;
+                }
             }
         </style>
     </head>
@@ -373,6 +476,14 @@
             </div>
 
         </footer>
+
+        <!-- Floating Call Button (Left) -->
+        <a href="tel:+18773477083" class="floating-call-btn" aria-label="Call +1 (877) 347-7083">
+            <span class="floating-call-icon" aria-hidden="true">
+                <i class="ph-bold ph-phone"></i>
+            </span>
+            <span class="floating-call-label">Call +1 (877) 347-7083</span>
+        </a>
 
         <!-- Back to top button -->
         <button data-back-top aria-label="Back to top" class="back-to-top fixed bottom-8 right-8 w-11 h-11 rounded-full flex items-center justify-center cursor-pointer border-0 bg-primary shadow-token-lg z-sticky">
