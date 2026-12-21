@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -40,3 +41,7 @@ Route::get('/terms-and-conditions', function () {
 Route::get('/terms-and-condtions', function () {
     return view('Frontend.terms-and-condtions');
 });
+
+require __DIR__ . '/auth.php';
+require __DIR__ . '/backend.php';
+require __DIR__ . '/frontend.php';

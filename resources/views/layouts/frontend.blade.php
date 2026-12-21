@@ -197,6 +197,28 @@
                 .site-topbar-aside {
                     display: none;
                 }
+                .custom-hero-desk {
+                    padding: 1rem 1.125rem !important;
+                    max-width: 100%;
+                }
+                .custom-hero-desk .custom-desk-stat {
+                    padding-inline: 0.5rem;
+                }
+                .custom-hero-desk .custom-desk-stat:first-child {
+                    padding-inline-start: 0;
+                }
+                .custom-hero-desk .custom-desk-stat:last-child {
+                    padding-inline-end: 0;
+                }
+                .custom-hero-desk .custom-desk-stat dt {
+                    font-size: 0.75rem;
+                    white-space: nowrap;
+                }
+                .custom-hero-desk .custom-desk-stat dd {
+                    font-size: 1.1875rem;
+                    line-height: 1.2;
+                    white-space: nowrap;
+                }
             }
             .floating-call-btn {
                 position: fixed;

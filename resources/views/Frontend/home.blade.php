@@ -45,28 +45,30 @@
 
             <div class="custom-hero-slot">
                 <div class="custom-desk custom-hero-desk" data-desk-live>
-                    <div class="flex items-center gap-3">
-                        <span class="custom-dot custom-dot--ok" aria-hidden="true"></span>
-                        <strong class="text-[1rem] font-semibold text-(--custom-on-ink)">Order Desk Open</strong>
-                        <span class="custom-desk-tag max-sm:hidden">US Toll-Free</span>
+                    <div class="flex items-center justify-between gap-2">
+                        <div class="flex items-center gap-2.5 min-w-0">
+                            <span class="custom-dot custom-dot--ok shrink-0" aria-hidden="true"></span>
+                            <strong class="text-[1rem] max-sm:text-[0.9375rem] font-semibold text-(--custom-on-ink) truncate">Availability Desk Live</strong>
+                        </div>
+                        <span class="custom-desk-tag max-sm:hidden shrink-0">24/7 Support</span>
                     </div>
-                    <dl class="custom-desk-stats grid grid-cols-3 py-4.5">
-                        <div class="custom-desk-stat">
-                            <dt>Fee to Call</dt>
-                            <dd class="max-sm:text-[1.5rem]">$0</dd>
+                    <dl class="custom-desk-stats grid grid-cols-3 py-4.5 max-sm:py-3.5">
+                        <div class="custom-desk-stat px-1 sm:px-3">
+                            <dt class="max-sm:text-[0.75rem] whitespace-nowrap">Bundles</dt>
+                            <dd class="max-sm:text-[1.25rem] whitespace-nowrap">TV + Net</dd>
                         </div>
-                        <div class="custom-desk-stat border-s border-s-(--custom-line-ink)">
-                            <dt>States Covered</dt>
-                            <dd class="max-sm:text-[1.5rem]">50</dd>
+                        <div class="custom-desk-stat px-1 sm:px-3 border-s border-s-(--custom-line-ink)">
+                            <dt class="max-sm:text-[0.75rem] whitespace-nowrap">Support</dt>
+                            <dd class="max-sm:text-[1.25rem] whitespace-nowrap">24/7</dd>
                         </div>
-                        <div class="custom-desk-stat border-s border-s-(--custom-line-ink)">
-                            <dt>Avg. Wait</dt>
-                            <dd class="max-sm:text-[1.5rem]">&lt; 1m</dd>
+                        <div class="custom-desk-stat px-1 sm:px-3 border-s border-s-(--custom-line-ink)">
+                            <dt class="max-sm:text-[0.75rem] whitespace-nowrap">Quote</dt>
+                            <dd class="max-sm:text-[1.25rem] whitespace-nowrap">Free</dd>
                         </div>
                     </dl>
-                    <div class="flex items-center justify-between gap-4 text-[0.9375rem]">
+                    <div class="flex items-center justify-between gap-3 text-[0.9375rem] max-sm:text-[0.8125rem]">
                         <span>Ready to check your ZIP code?</span>
-                        <a href="tel:+18773477083" class="font-semibold text-(--custom-ok) tabular-nums">+1 (877) 347-7083</a>
+                        <a href="{{ route('contact') }}" class="font-semibold text-(--custom-ok) hover:underline whitespace-nowrap shrink-0">Get in Touch &rarr;</a>
                     </div>
                 </div>
             </div>

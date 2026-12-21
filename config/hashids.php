@@ -60,9 +60,6 @@ if (!function_exists('registerHashIdsBindings')) {
  */
     function registerHashIdsBindings($config, $path, $namespace)
     {
-        if (!is_dir($path)) {
-            return $config;
-        }
         $classes = scandir($path);
 
         foreach ($classes as $idx => $class) {

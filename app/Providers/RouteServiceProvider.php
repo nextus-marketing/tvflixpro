@@ -34,6 +34,9 @@ class RouteServiceProvider extends ServiceProvider
 
             Route::middleware('web')
                 ->group(base_path('routes/web.php'));
+
+            $this->registerRouteBinding(app_path() . DS . 'Models', 'App\\Models\\');
+
         });
     }
 
